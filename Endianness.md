@@ -32,3 +32,7 @@ Generated P4 packet processing pipeline uses big-endianness or host byte-order. 
         * `PacketData[1].data = reverse(data[127:64])`
         * `PacketData[0].mask = reverseBits(mask[7:0])`
         * `PacketData[1].mask = reverseBits(mask[15:8]) `
+
+
+* Captured from Nic:
+    * `0201161514131211 0045000806050403`, where it should be `1112131415160102 0304050608004500`
