@@ -1,6 +1,4 @@
-
-Currently, we used both big-endianness and little-endianness in the pipeline.
-
+Unfortunately, we have both big and little-endianness in pipeline. 
 ## Big Endianness
 * memory
 * struct EtherData
@@ -10,4 +8,6 @@ Currently, we used both big-endianness and little-endianness in the pipeline.
 * struct PacketData
 
 ## Endianness conversion
-* Packet Buffer
+* writePacketData()
+* combine()
+* split()
