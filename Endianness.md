@@ -23,16 +23,12 @@ Generated P4 packet processing pipeline uses big-endianness or host byte-order. 
     * `writeData` : takes `EtherData` and stores to `memBuffer` in `PacketBuffer.bsv`
 
 * Flow from Rx to Tx:
-    * `MacToRing` : Takes 2 beats of Bit#(64) in network order, generate one beat of Bit#(128) in host order.
+    * `MacToRing` : Takes 2 beats of Bit#(64) in network order
     * `combine(vec(v0, v1))`
-        * `EtherData.data = {reverse(v1), reverse(v0)}`
-        * `EtherData.mask = {reverseBits(v1.mask), reverseBits(v0.mask)}`
+        * `EtherData.data = {v1, v0}`
+        * `EtherData.mask = {v1.mask, v0.mask}`
     * `RingToMac` : Take one beat of Bit#(128), generate two beats of Bit#(64) in network order.
-        * `PacketData[0].data = reverse(data[63:0])`
-        * `PacketData[1].data = reverse(data[127:64])`
-        * `PacketData[0].mask = reverseBits(mask[7:0])`
-        * `PacketData[1].mask = reverseBits(mask[15:8]) `
-
-
-* Captured from Nic:
-    * `0201161514131211 0045000806050403`, where it should be `1112131415160102 0304050608004500`
+        * `PacketData[0].data = data[63:0]`
+        * `PacketData[1].data = data[127:64]`
+        * `PacketData[0].mask = mask[7:0]`
+        * `PacketData[1].mask = mask[15:8]`
