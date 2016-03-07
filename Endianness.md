@@ -1,11 +1,11 @@
 Unfortunately, we have both big and little-endianness in pipeline. 
 ### Big Endianness
 * memory
-* struct EtherData
+* `struct EtherData`
 
 ### Little Endianness
 * 10G Mac
-* struct PacketData
+* `struct PacketData`
 * Avalon Streaming
 * AXI Streaming
 
