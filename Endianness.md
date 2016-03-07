@@ -16,7 +16,7 @@ Generated P4 packet processing pipeline uses big-endianness or host byte-order. 
 * `split()`
 
 ### Example
-* `writePacketData(Vector#(2, Bit#(64) data))`
-* `01020304 05060708 090a0b0c 0d0e0f10 11121314 15161718 19202122 23242526`
+* `lpcap`                 `0045000806050403 0201161514131211`
+* `writePacketData 
 
-    test
+* 
