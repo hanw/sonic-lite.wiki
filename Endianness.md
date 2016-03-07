@@ -1,4 +1,5 @@
-Unfortunately, we have both big and little-endianness in pipeline. 
+Generated P4 packet processing pipeline uses big-endianness or host byte-order. Network facing modules, such as MAC or Avalon/AXI use little-endianness or network byte-order.
+
 ### Big Endianness
 * memory
 * `struct EtherData`
