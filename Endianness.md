@@ -28,7 +28,7 @@ Generated P4 packet processing pipeline uses big-endianness or host byte-order. 
         * `EtherData.data = {reverse(v1), reverse(v0)}`
         * `EtherData.mask = {reverseBits(v1.mask), reverseBits(v0.mask)}`
     * `RingToMac` : Take one beat of Bit#(128), generate two beats of Bit#(64) in network order.
-        * `PacketData[0].data = reverse(data[63:0])
-        * `PacketData[1].data = reverse(data[127:64])
-        * `PacketData[0].mask = reverseBits(mask[7:0])
-        * `PacketData[1].mask = reverseBits(mask[15:8]) 
+        * `PacketData[0].data = reverse(data[63:0])`
+        * `PacketData[1].data = reverse(data[127:64])`
+        * `PacketData[0].mask = reverseBits(mask[7:0])`
+        * `PacketData[1].mask = reverseBits(mask[15:8]) `
