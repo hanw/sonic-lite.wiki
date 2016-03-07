@@ -10,6 +10,6 @@ Unfortunately, we have both big and little-endianness in pipeline.
 * AXI Streaming
 
 ### Endianness conversion
-* writePacketData()
-* combine()
-* split()
+* `writePacketData()`
+* `combine()`
+* `split()`
